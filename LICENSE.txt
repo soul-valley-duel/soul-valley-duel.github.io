@@ -1,0 +1,11 @@
+靈谷對決 © 2026　版權所有，保留一切權利。
+
+未經書面同意，不得複製、修改、散布、再發布或用於其他作品（程式、圖片、文字、音樂）。
+公開放在這裡只是為了讓遊戲可以在瀏覽器執行，不代表授權使用。
+
+All rights reserved. No permission is granted to copy, modify, distribute or reuse any part of this game.
+
+例外：
+- 字型 Chiron GoRound TC（昭源環方）：SIL OFL 1.1，見 font-OFL.txt
+- supabase.js：Supabase，MIT License，見 third-party/supabase-MIT.txt
+- 部分音效來自 CC0 素材，該素材本身屬公眾領域
